@@ -12,3 +12,8 @@ These can make existing libraries much more pleasant to deal with by letting you
   - The compiler will also look for implicit definitions in the companion object of the source or expected target types of the conversion.
 
 **3. Non-Ambiguity Rule**: An implicit conversion is only inserted if there is no other possible conversion to insert, i.e. it will refuse to choose between two possible implicit conversions.
+
+**4. One-at-a-time Rule**: The compiler does not insert further implicit conversions when it is already in the middle of trying another implicit. The compiler will never rewrite `x + y` to `convert1(convert2(x)) + y`.
+
+**5. Explicits-First Rule**: The compiler will not change code that already works.
+
