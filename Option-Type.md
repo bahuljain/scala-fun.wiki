@@ -1,5 +1,3 @@
-### [Option Type](src/week5/OptionType.scala)
-
 - `Option` type is also another beauty. Workaround for NullPointerException in Java.
 
 - `isDefined` returns true if the Option type is of instance Some else false.
