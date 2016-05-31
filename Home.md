@@ -1,1 +1,3 @@
-Welcome to the scala-fun wiki!
+[Pattern Matching](Pattern Matching)  
+[Option Type](Option Type)  
+[Implicits](Implicits)
