@@ -1,3 +1,5 @@
+> A pattern match includes a sequence of alternatives, each starting with the keyword `case`. Each alternative includes a pattern and one or more expressions, which will be evaluated if the pattern matches.
+
 - **Typed Patterns**: types in patterns allowed (wow).
 
 	```scala
