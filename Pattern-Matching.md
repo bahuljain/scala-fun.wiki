@@ -1,5 +1,3 @@
-## Pattern Matching
-
 - **Typed Patterns**: types in patterns allowed (wow).
 
 	```scala
