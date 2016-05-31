@@ -1,4 +1,5 @@
 [Pattern Matching](Pattern Matching)  
 [Option Type](Option Type)  
+[Either Type](Either Type)  
 [Error Handling with Try](Try)  
 [Implicits](Implicits)
