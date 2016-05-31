@@ -1,4 +1,7 @@
-## Scala Cheatsheet
+#### Scala
+
+***
+
 
 [Pattern Matching](Pattern Matching)  
 [Option Type](Option Type)  
