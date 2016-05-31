@@ -17,3 +17,30 @@ These can make existing libraries much more pleasant to deal with by letting you
 
 **5. Explicits-First Rule**: The compiler will not change code that already works.
 
+### Use Cases
+
+**1. Implicits conversion to an expected type**: Whenever the compiler sees an X, but needs a Y, it will look for an implicit function that converts X to Y.
+  
+  ```scala
+  val j: Int = 3.5    // does not compile
+
+  implicit def doubleToInt(x: Double): Int = x.toInt
+  val i: Int = 3.5    // compiles correctly with i = 3
+  ```
+
+**2. Converting the Receiver**: Implicit conversion is applied to the receiver of a method call, i.e. the object on which the method is invoked. This has two main uses:
+
+  1. Interoperating with new types
+
+  ```scala
+  class Rational(n: Int, d: Int) {
+    def + (that: Rational): Rational = ...
+  }
+ 
+  implicit def int2rational(x: Int) = Rational(x,1)
+  1 + Rational(1,2)    // converts 1 to rational then uses the + method of class Rational
+  ``` 
+
+  2. Simulating new syntax: e.g. `Map(1 -> "one", 2 -> "two", 3 -> "three")`. It seems like new syntax has been added.
+
+**3. Implicit Parameters**: 
