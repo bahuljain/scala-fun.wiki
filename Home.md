@@ -1,3 +1,3 @@
 ## Scala Cheatsheet
 
-[Implicits]()
+[Implicits](Implicits)
