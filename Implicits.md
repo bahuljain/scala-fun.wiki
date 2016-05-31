@@ -1,11 +1,9 @@
-# Implicits
-
 > Implicit definitions are those that the compiler is allowed to insert into a
 > program in order to fix any of its type errors. 
 
 These can make existing libraries much more pleasant to deal with by letting you leave out tedious, obvious details that obscure the interesting parts of your code. Used tastefully, this results in code that is focused on the interesting, non-trivial parts of your program.
 
-## Rules 
+### Rules 
 
 **1. Marking Rule**: Only definitions marked using `implicit` keyword are available to compiler.  
 
