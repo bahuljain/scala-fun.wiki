@@ -8,4 +8,5 @@
 [Either Type](Either Type)  
 [Error Handling with Try](Try)  
 [Type Classes](Type Classes)  
-[Implicits](Implicits)
+[Implicits](Implicits)  
+[SBT](SBT)  
