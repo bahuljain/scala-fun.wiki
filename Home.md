@@ -3,4 +3,5 @@
 [Option Type](Option Type)  
 [Either Type](Either Type)  
 [Error Handling with Try](Try)  
+[Type Classes](Type Classes)  
 [Implicits](Implicits)
