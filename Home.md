@@ -1,5 +1,6 @@
 [Partially Defined Functions](Partially Defined Functions)  
-[Pattern Matching](Pattern Matching)  
+[Pattern Matching](Pattern Matching)
+[Factory Method and Extractor](Factory Method and Extractor)    
 [Option Type](Option Type)  
 [Either Type](Either Type)  
 [Error Handling with Try](Try)  
