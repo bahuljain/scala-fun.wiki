@@ -1,24 +1,24 @@
 - `def unapply(object: S): Option[(T1, ..., Tn)]` extractor for multiple values.
 
-```scala
-class User(val name: String, val age: Int)
+  ```scala
+  class User(val name: String, val age: Int)
 
-object User {
-	// factory method
+  object User {
+  	// factory method
 	def apply(name: String, age: Int): User = new User(name, age)
 
 	// extractor method
 	def unapply(user: User): Option[(String, Int)] = Some(user.name, user.age)
-}
+  }
 
-object UserTest extends App {
+  object UserTest extends App {
 	// factory method called here.
 	val person: User = User("bahul", 23)
 
 	// unapply method called here.
 	val User(name, age) = person
 	val n User a = person
-}
+  }
 ```
 
 - with case classes extractors come for free.
