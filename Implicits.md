@@ -40,7 +40,17 @@ These can make existing libraries much more pleasant to deal with by letting you
   implicit def int2rational(x: Int) = Rational(x,1)
   1 + Rational(1,2)    // converts 1 to rational then uses the + method of class Rational
   ``` 
+  
+  similarly with classes (pimp my library)
+ 
+  ```scala
+  implicit class RichString(val s: String) {
+    def incr = s.map(c => (c + 1).toChar)
+  }
 
+  "HAL".incr    // returns the string "IBM"
+  ```
+  
   2. Simulating new syntax: e.g. `Map(1 -> "one", 2 -> "two", 3 -> "three")`. It seems like new syntax has been added.
 
 **3. Implicit Parameters**: Compiler inserts `implicits` within the entire last curried argument list. For e.g. the compiler might replace `someCall(a)` with `someCall(a)(b, c, d)`. For this, not only must the inserted identifiers, such as `b`, `c`, and `d` be marked implicit where they are defined, but also the last parameter list in `someCall`’s definition must be marked implicit.
