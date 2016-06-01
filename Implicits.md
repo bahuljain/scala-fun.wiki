@@ -51,5 +51,27 @@ These can make existing libraries much more pleasant to deal with by letting you
 
   // here the parameters 'prompt' and 'drink' should be available as implicit in the current scope
   greet("Joe")    
+  greet("Joe")(prompt, drink)    // this also works perfectly.
   ```
 
+**Style Rule**: Use custom role-determining named type for types of implicit parameters.
+
+### View Bounds
+
+Sometimes when implicit arguments are never explicitly used anywhere, they can be removed from the parameter list using View Bounds.
+
+```scala
+def max[T](elements: List[T])(implicit ord: T => Ordered[T]): T = { ... }
+
+def max[T <% Ordered[T]](elements: List[T]): T = { ... }    // same as above function
+```
+
+`T <% Ordered[T]` means `T` can be treated as (or can be converted to) `Ordered[T]` whereas `T <: Ordered[T]` means `T` is a subtype of `Ordered[T]`.
+
+### Debugging
+
+```scala
+$ scalac -Xprint:typer filename.scala
+``` 
+
+shows how the code looks like after all implicit conversions have been added by the type checker.
