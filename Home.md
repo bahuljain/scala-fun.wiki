@@ -1,4 +1,4 @@
-[Partially Defined Functions](Partially Defined Functions)
+[Partially Defined Functions](Partially Defined Functions)  
 [Pattern Matching](Pattern Matching)  
 [Option Type](Option Type)  
 [Either Type](Either Type)  
