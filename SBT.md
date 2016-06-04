@@ -25,3 +25,33 @@ interpreter.
 - `package-doc` creates JAR with docs.
 
 - `update` updates external dependencies
+
+- Basic build settings go in `build.sbt` in the base directory of the project.
+
+- sbt version can be forced by entering the line `sbt.version=0.13.11` in the `file base/project/build.properties`.
+
+### Source Code Directory Structure
+
+```
+src/
+  main/
+    resources/
+       <files to include in main jar here>
+    scala/
+       <main Scala sources>
+    java/
+       <main Java sources>
+  test/
+    resources/
+       <files to include in test jar here>
+    scala/
+       <test Scala sources>
+    java/
+       <test Java sources>
+```
+
+### Build Products
+
+- Generated files (compiled classes, packaged jars, managed files, caches, and documentation) will be written to the `target` directory by default.
+- `target/` should be added to the `.gitignore` file.
+
