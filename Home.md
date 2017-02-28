@@ -2,7 +2,7 @@
 [Partially Defined Functions](Partially Defined Functions)  
 [Function Composition](Function Composition)  
 [Pattern Matching](Pattern Matching)  
-[Factory Method and Extractor](Factory Method and Extractor)    
+[Factory Method and Extractors](Factory Method and Extractors)    
 [Monads](Monads)  
 [Option Type](Option Type)  
 [Either Type](Either Type)  
